@@ -1,0 +1,12 @@
+{
+  "version": "1",
+  "domain_lists": [
+    {
+      "name_ru": "Meridian — полный список доменов",
+      "format": "srs",
+      "id": "meridian_domains",
+      "url": "https://raw.githubusercontent.com/qdz1337/meridian-lists/main/forkozz/domains.srs",
+      "source_name": "Meridian"
+    }
+  ]
+}
